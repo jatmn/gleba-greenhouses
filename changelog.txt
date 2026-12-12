@@ -1,4 +1,13 @@
 --------------------------------------------------------------------------------------------
+Version: 1.1.0
+Date: 12. 12. 2026
+  Changes:
+    - Ported both greenhouses to Factorio 2.1 with Space Age as Gleba Greenhouses Continued.
+    - Kept the original prototype names so existing greenhouses and research carry over.
+  Bugfixes:
+    - Restored the two module slots on each greenhouse.
+
+--------------------------------------------------------------------------------------------
 Version: 1.0.2
 Date: 22. 06. 2025
   Fixes:

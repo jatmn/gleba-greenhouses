@@ -13,19 +13,14 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Set up zip file name
-        id: zipinfo
-        run: |
-          PROJECT_NAME="gleba-greenhouses"
-          ZIP_NAME="${PROJECT_NAME}_${GITHUB_REF##*/}.zip"
-          echo "ZIP_NAME=${ZIP_NAME}" >> $GITHUB_ENV
-          echo "PROJECT_NAME=${PROJECT_NAME}" >> $GITHUB_ENV
-
       - name: Create zip archive
         run: |
-          mkdir -p "${PROJECT_NAME}"
-          rsync -av --exclude .git/ --exclude .github/ --exclude util/ --exclude .gitignore ./ "${PROJECT_NAME}/"
-          zip -r "$ZIP_NAME" ${PROJECT_NAME}
+          name=$(jq -r .name info.json)
+          version=$(jq -r .version info.json)
+          folder="${name}_${version}"
+          git archive --format=zip --prefix="$folder/" -o "$folder.zip" HEAD \
+            info.json data.lua changelog.txt LICENSE README.md thumbnail.png graphics locale prototypes
+          echo "ZIP_NAME=$folder.zip" >> "$GITHUB_ENV"
 
       - name: Create GitHub Release
         uses: softprops/action-gh-release@v2

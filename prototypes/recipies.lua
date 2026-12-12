@@ -2,15 +2,9 @@ data:extend({
   {
     type = "recipe",
     name = "gg-gleba-greenhouse-yumako",
-    category = "organic-or-hand-crafting",
-    icon = "__gleba-greenhouses__/graphics/icons/bio_greenhouse_yumako.png",
+    categories = {"organic", "hand-crafting"},
+    icon = "__gleba-greenhouses-continued__/graphics/icons/bio_greenhouse_yumako.png",
     icon_size = 64,
-    icons = {
-      {
-        icon = "__gleba-greenhouses__/graphics/icons/bio_greenhouse_yumako.png",
-        icon_size = 64,
-      }
-    },
     order = "a[bi]",
     enabled = false,
     energy_required = 2.5,
@@ -30,15 +24,9 @@ data:extend({
   {
     type = "recipe",
     name = "gg-gleba-greenhouse-jellynut",
-    category = "organic-or-hand-crafting",
-    icon = "__gleba-greenhouses__/graphics/icons/bio_greenhouse_jellynut.png",
+    categories = {"organic", "hand-crafting"},
+    icon = "__gleba-greenhouses-continued__/graphics/icons/bio_greenhouse_jellynut.png",
     icon_size = 64,
-    icons = {
-      {
-        icon = "__gleba-greenhouses__/graphics/icons/bio_greenhouse_jellynut.png",
-        icon_size = 64,
-      }
-    },
     order = "a[bi]",
     enabled = false,
     energy_required = 2.5,
@@ -61,13 +49,7 @@ data:extend({
     name = "gg-grow-yumako",
     icon = "__space-age__/graphics/icons/yumako-3.png",
     icon_size = 64,
-    icons = {
-      {
-        icon = "__space-age__/graphics/icons/yumako-3.png",
-        icon_size = 64,
-      }
-    },
-    category = "gg-gleba-greenhouses-yumako",
+    categories = {"gg-gleba-greenhouses-yumako"},
     energy_required = 480,
     ingredients = {
         {type = "fluid", name = "water", amount = 20},
@@ -86,13 +68,7 @@ data:extend({
     name = "gg-grow-jellynut",
     icon = "__space-age__/graphics/icons/jellynut-3.png",
     icon_size = 64,
-    icons = {
-      {
-        icon = "__space-age__/graphics/icons/jellynut-3.png",
-        icon_size = 64,
-      }
-    },
-    category = "gg-gleba-greenhouses-jellynut",
+    categories = {"gg-gleba-greenhouses-jellynut"},
     energy_required = 480,
     ingredients = {
         {type = "fluid", name = "water", amount = 20},
