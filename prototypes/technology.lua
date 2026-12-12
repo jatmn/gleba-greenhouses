@@ -2,7 +2,7 @@ data:extend({
     {
         type = "technology",
         name = "gg-gleba-greenhouses",
-        icon = "__gleba-greenhouses__/graphics/technology/Bio_Farm_Tech_128.png",
+        icon = "__gleba-greenhouses-continued__/graphics/technology/Bio_Farm_Tech_128.png",
         icon_size = 128,
         effects = {
             {

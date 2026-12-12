@@ -1,19 +1,13 @@
-local sounds = require("__base__.prototypes.entity.sounds")
+local pipe_picture = require("__base__.prototypes.entity.assembler-pictures").assembler3pipepictures
 
 data:extend({
   {
     type = "assembling-machine",
     name = "gg-gleba-greenhouse-yumako",
-    icon = "__gleba-greenhouses__/graphics/icons/bio_greenhouse_yumako.png",
+    icon = "__gleba-greenhouses-continued__/graphics/icons/bio_greenhouse_yumako.png",
     icon_size = 64,
-    icons = {
-      {
-        icon = "__gleba-greenhouses__/graphics/icons/bio_greenhouse_yumako.png",
-        icon_size = 64,
-      }
-    },
     flags = {"placeable-neutral", "placeable-player", "player-creation"},
-    minable = {hardness = 0.2, mining_time = 0.25, result = "gg-gleba-greenhouse-yumako"},
+    minable = {mining_time = 0.25, result = "gg-gleba-greenhouse-yumako"},
     collision_box = {{-1.2, -1.2}, {1.2, 1.2}},
     selection_box = {{-1.5, -1.5}, {1.5, 1.5}},
     max_health = 250,
@@ -37,19 +31,17 @@ data:extend({
     fluid_boxes = {
       {
         production_type = "input",
-        pipe_picture = assembler3pipepictures(),
+        pipe_picture = pipe_picture,
         pipe_covers = pipecoverspictures(),
         volume = 1000,
         pipe_connections = {{ flow_direction = "input", direction = defines.direction.north, position = {0, -1} }}
       },
     },
-    module_specification = {
-      module_slots = 2
-    },
+    module_slots = 2,
     allowed_effects = {"consumption", "speed", "productivity", "pollution"},
     graphics_set = {
         animation = {
-          filename = "__gleba-greenhouses__/graphics/entities/bio_greenhouse_yumako_off.png",
+          filename = "__gleba-greenhouses-continued__/graphics/entities/bio_greenhouse_yumako_off.png",
           width = 113,
           height = 93,
           frame_count = 1,
@@ -60,7 +52,7 @@ data:extend({
           {
             light = {intensity = 1, size = 6},
             animation = {
-              filename = "__gleba-greenhouses__/graphics/entities/bio_greenhouse_yumako_on.png",
+              filename = "__gleba-greenhouses-continued__/graphics/entities/bio_greenhouse_yumako_on.png",
               width = 113,
               height = 93,
               frame_count = 1,
@@ -72,22 +64,16 @@ data:extend({
     },
     open_sound = { filename = "__base__/sound/machine-open.ogg", volume = 0.85 },
     close_sound = { filename = "__base__/sound/machine-close.ogg", volume = 0.75 },
-    vehicle_impact_sound = sounds.generic_impact,
+    impact_category = "metal",
   },
 
   {
     type = "assembling-machine",
     name = "gg-gleba-greenhouse-jellynut",
-    icon = "__gleba-greenhouses__/graphics/icons/bio_greenhouse_jellynut.png",
+    icon = "__gleba-greenhouses-continued__/graphics/icons/bio_greenhouse_jellynut.png",
     icon_size = 64,
-    icons = {
-      {
-        icon = "__gleba-greenhouses__/graphics/icons/bio_greenhouse_jellynut.png",
-        icon_size = 64,
-      }
-    },
     flags = {"placeable-neutral", "placeable-player", "player-creation"},
-    minable = {hardness = 0.2, mining_time = 0.25, result = "gg-gleba-greenhouse-jellynut"},
+    minable = {mining_time = 0.25, result = "gg-gleba-greenhouse-jellynut"},
     collision_box = {{-1.2, -1.2}, {1.2, 1.2}},
     selection_box = {{-1.5, -1.5}, {1.5, 1.5}},
     max_health = 250,
@@ -111,19 +97,17 @@ data:extend({
     fluid_boxes = {
       {
         production_type = "input",
-        pipe_picture = assembler3pipepictures(),
+        pipe_picture = pipe_picture,
         pipe_covers = pipecoverspictures(),
         volume = 1000,
         pipe_connections = {{ flow_direction = "input", direction = defines.direction.north, position = {0, -1} }}
       },
     },
-    module_specification = {
-      module_slots = 2
-    },
+    module_slots = 2,
     allowed_effects = {"consumption", "speed", "productivity", "pollution"},
     graphics_set = {
         animation = {
-          filename = "__gleba-greenhouses__/graphics/entities/bio_greenhouse_jellynut_off.png",
+          filename = "__gleba-greenhouses-continued__/graphics/entities/bio_greenhouse_jellynut_off.png",
           width = 113,
           height = 93,
           frame_count = 1,
@@ -134,7 +118,7 @@ data:extend({
           {
             light = {intensity = 1, size = 6},
             animation = {
-              filename = "__gleba-greenhouses__/graphics/entities/bio_greenhouse_jellynut_on.png",
+              filename = "__gleba-greenhouses-continued__/graphics/entities/bio_greenhouse_jellynut_on.png",
               width = 113,
               height = 93,
               frame_count = 1,
@@ -146,6 +130,6 @@ data:extend({
     },
     open_sound = { filename = "__base__/sound/machine-open.ogg", volume = 0.85 },
     close_sound = { filename = "__base__/sound/machine-close.ogg", volume = 0.75 },
-    vehicle_impact_sound = sounds.generic_impact,
+    impact_category = "metal",
   },
 })
